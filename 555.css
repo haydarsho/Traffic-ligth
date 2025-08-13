@@ -1,0 +1,93 @@
+.box{
+
+display: flex;
+gap: 50px;
+justify-content: center;
+
+}
+
+.cont{
+
+width: 300px;
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 5px;
+border-radius: 20px;
+border: 1px solid grey;
+margin-top: 30px;
+
+}
+
+.delet{
+    padding: 3px;
+    padding-left: 40px;
+    padding-right: 40px;
+    color: white;
+    background-color: black;
+    border-radius: 5px;
+    font-family: sans-serif;
+}
+
+.div1{
+
+display: flex;
+flex-direction: column;
+width: 230px;
+gap: 10px;
+margin: 20px;
+
+
+
+
+}
+
+
+.info{
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid red;
+    background-color: black;
+    margin: 10px;
+    
+}
+
+
+
+.h2{
+
+color: grey;
+   display: flex;
+      justify-content: center;
+      align-items: center;
+      
+      text-align: center;
+
+}
+
+
+.h1{
+
+font-family: sans-serif;
+
+
+}
+
+
+.btn{
+
+padding: 10px;
+background-color: black;
+color: white;
+border-radius: 20px;
+margin-top: 20px;
+
+
+}
+
+
+
+
+
+
+

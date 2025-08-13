@@ -1,0 +1,44 @@
+.main{
+    padding-left: 70px;
+}
+
+.plus{
+    background-color: green;
+    color: white;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.mines{
+    background-color: red;
+    color: white;
+      padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.zero{
+    background-color: black;
+    color: white;
+      padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.op{
+    
+    width: 150px;
+    padding: 30px;
+    margin-left: 650px;
+    margin-top: 300px;
+}
+
+
+
+
+
+

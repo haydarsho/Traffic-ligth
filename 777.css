@@ -1,0 +1,93 @@
+.h1Red{
+
+    display: flex;
+flex-direction: column;
+align-items: center;
+color: rgb(120, 17, 17);
+font-size: 27px;
+
+
+}
+
+.h1Yellow{
+
+    display: flex;
+flex-direction: column;
+align-items: center;
+color: rgb(129, 131, 15);
+font-size: 27px;
+
+}
+
+.h1Green{
+
+    display: flex;
+flex-direction: column;
+align-items: center;
+color: rgb(12, 92, 18);
+font-size: 27px;
+
+}
+
+
+.red{
+
+    display: flex;
+flex-direction: column;
+align-items: center;
+border: 2px solid white;
+
+}
+
+
+.green{
+
+    display: flex;
+flex-direction: column;
+align-items: center;
+border: 2px solid white;
+margin-top: 5px;
+
+}
+
+
+.yellow{
+
+    display: flex;
+flex-direction: column;
+align-items: center;
+border: 2px solid white;
+margin-top: 5px;
+
+}
+
+.div1{
+
+background-color: black;
+padding: 20px;
+border-radius: 30px;
+
+
+
+}
+
+
+
+
+.body1{
+
+background-image: url(https://avatars.mds.yandex.net/get-vertis-journal/4469561/dV_2.jpg_1695590403393/orig);
+margin-left: 400px;
+margin-top: 30px;
+
+}
+
+.div2{
+margin-left: 37px;
+
+}
+
+.div3{
+    margin-right: 20px;
+    margin-bottom: 60px;
+}
